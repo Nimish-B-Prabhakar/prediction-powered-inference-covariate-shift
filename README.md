@@ -15,14 +15,17 @@ Prediction-Powered Inference (PPI) combines a small labeled sample ($n$) with ma
 
 ## Visual Results
 
-### 1. Precision Gain vs. Theoretical $n / (1 - \rho^2)$ Bound (2018 US Census)
+### 1. Cross-PPI Interval Width & Coverage on Credit Default ($N = 30{,}000,\ n = 500$)
+![Cross-PPI Monte Carlo Simulation on Credit Default](./figures/credit_default_cppi.png)
+
+### 2. Precision Gain vs. Theoretical $n / (1 - \rho^2)$ Bound (2018 US Census)
 ![PPI++ Effective Sample Size on US Census](./figures/census_effective_labels.png)
 
-### 2. Covariate Shift: Target vs. Source Rectifier Labels (California $\to$ Texas)
+### 3. Covariate Shift: Target vs. Source Rectifier Labels (California $\to$ Texas)
 ![Covariate Shift Coverage Collapse](./figures/covariate_shift_coverage.png)
 
 ## Repository Contents
 * `PPI_Report_STAT_8003.pdf` — Complete 10-page methodology and empirical analysis report.
-* `figures/` — High-resolution plots from the Census and covariate-shift experiments.
+* `figures/` — High-resolution plots from the credit-default and US Census experiments.
 
-*Note: Simulation and evaluation scripts are currently being refactored for standalone release
+*Note: Simulation and evaluation scripts are currently being refactored into standalone modules
